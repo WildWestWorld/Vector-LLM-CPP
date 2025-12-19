@@ -1,0 +1,3 @@
+iex "& {$(irm get.scoop.sh)} -RunAsAdmin"
+scoop install gcc cmake
+scoop install gdb

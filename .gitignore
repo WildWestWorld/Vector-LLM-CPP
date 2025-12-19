@@ -1,0 +1,36 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# CMake / Build
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.lib
+*.obj
+*.o
+*.ilk
+*.idb
+*.pch
+*.manifest
+
+# Other IDE files
+*.user
+*.suo
+*.vcxproj.user
+*.sln.iml
+
+
